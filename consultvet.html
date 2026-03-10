@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetPalooza – Pet Supply Store</title>
+     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="consultvet.css">
+</head>
+<body>
+     <!-- ═══════════════════════════════
+     TOP CONTACT BAR
+═══════════════════════════════ -->
+  <div class="top-bar">
+    <a href="smallpets.html">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.2"
+        stroke-linecap="round">
+        <path d="M22 16.92v3a2 2 0 01-2.18 2
+               19.79 19.79 0 01-8.63-3.07
+               A19.5 19.5 0 013.07 9.81
+               19.79 19.79 0 01.12 1.18 2 2 0 012.1 0h3
+               a2 2 0 012 1.72c.13.96.36 1.9.7 2.81
+               a2 2 0 01-.45 2.11L6.14 7.9
+               a16 16 0 006.97 6.97l1.27-1.27
+               a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7
+               A2 2 0 0122 16.92z" />
+      </svg>
+      +91-1234567890
+    </a>
+    <a href="#">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.2"
+        stroke-linecap="round">
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+        <polyline points="22,6 12,13 2,6" />
+      </svg>
+      Support@petpalooza.com
+    </a>
+  </div>
+
+  <!-- ═══════════════════════════════
+     MAIN HEADER  (white)
+═══════════════════════════════ -->
+  <div class="main-header">
+
+    <!-- LOGO: two paw prints, green→brown gradient -->
+    <a class="logo" href="#">
+      <svg width="66" height="42" viewBox="0 0 130 48" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="pg1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#25c922" />
+            <stop offset="100%" stop-color="#de842a" />
+          </linearGradient>
+          <linearGradient id="pg2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#25c922" />
+            <stop offset="100%" stop-color="#de842a" />
+          </linearGradient>
+        </defs>
+        <!-- Paw 1 -->
+        <g>
+          <ellipse cx="32" cy="34" rx="13" ry="10" fill="url(#pg1)" />
+          <ellipse cx="20" cy="24" rx="6" ry="7.5" fill="url(#pg1)" />
+          <ellipse cx="32" cy="18" rx="6" ry="7.5" fill="url(#pg1)" />
+          <ellipse cx="44" cy="24" rx="6" ry="7.5" fill="url(#pg1)" />
+          <ellipse cx="25" cy="13" rx="4.5" ry="5.5" fill="url(#pg1)" />
+        </g>
+        <!-- Paw 2 -->
+        <g transform="translate(60,2)">
+          <ellipse cx="32" cy="34" rx="13" ry="10" fill="url(#pg2)" />
+          <ellipse cx="20" cy="24" rx="6" ry="7.5" fill="url(#pg2)" />
+          <ellipse cx="32" cy="18" rx="6" ry="7.5" fill="url(#pg2)" />
+          <ellipse cx="44" cy="24" rx="6" ry="7.5" fill="url(#pg2)" />
+          <ellipse cx="25" cy="13" rx="4.5" ry="5.5" fill="url(#pg2)" />
+        </g>
+      </svg>
+      <span class="logo-text">PetPalooza</span>
+    </a>
+    <!-- SEARCH BAR -->
+    <div class="search-wrap">
+      <div class="search-bar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2.5">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="text" placeholder="Search for products">
+      </div>
+    </div>
+
+    <!-- RIGHT NAV + ICONS -->
+    <div class="header-right">
+      <a href="Home.html" class="hlink">Home</a>
+      <a href="About.html" class="hlink">About</a>
+      <a href="Contact.html" class="hlink">Contact</a>
+
+      <a href="login.html" class="hlink icon">
+        <i class="bx bx-user-circle"></i> Login
+      </a>
+
+      <div class="cart-wrap">
+        <a href="cart.html" class="hlink icon">
+          <i class="bx bx-cart-alt"></i>
+          Cart
+        </a>
+        <span class="badge-1">1</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════
+     NAV BAR  — blue, centered
+═══════════════════════════════ -->
+  <nav class="nav-bar">
+    <a href="dogpage.html">Dog <svg viewBox="0 0 24 24">
+        <polyline points="6 9 12 15 18 9" />
+      </svg></a>
+    <a href="catpage.html">Cat <svg viewBox="0 0 24 24">
+        <polyline points="6 9 12 15 18 9" />
+      </svg></a>
+    <a href="smallpets.html">Small pets <svg viewBox="0 0 24 24">
+        <polyline points="6 9 12 15 18 9" />
+      </svg></a>
+    <a href="petservice.html">Pet Service <svg viewBox="0 0 24 24">
+        <polyline points="6 9 12 15 18 9" />
+      </svg></a>
+    <a href="#">Shop by Brand <svg viewBox="0 0 24 24">
+        <polyline points="6 9 12 15 18 9" />
+      </svg></a>
+    <a href="#">Shop by Breed <svg viewBox="0 0 24 24">
+        <polyline points="6 9 12 15 18 9" />
+      </svg></a>
+    <a href="#" class="active">Consult a Vet</a>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <div class="breadcrumb-row">
+      <a href="Home.html">Home</a>
+      <span>/ Consult Vet</span>
+    </div>
+  </div>
+
+   <!-- ══════════════════════════════
+       SECTION 1 — HERO BANNER
+  ══════════════════════════════ -->
+  <section class="hero">
+    <img
+      class="hero-img"
+      src="/petstoreassets/consultcover.png"
+      onerror="this.style.background='#b0cce0'"
+      alt="Vet examining dog">
+    <div class="hero-overlay-card">
+      <h1>Instant and complete vet care<br>Wherever you are
+      <br>At only &nbsp;299 , get end-to-end<br>support from our vets</h1>
+    </div>
+    <a href="consultation.html" class="hero-cta">Consult Now</a>
+  </section>
+
+  <!-- ══════════════════════════════
+       SECTION 2 — FEATURE BAR
+  ══════════════════════════════ -->
+  <section class="feature-bar">
+    <div class="feature-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        <polyline points="9 12 11 14 15 10"/>
+      </svg>
+      <span>Verified Doctors</span>
+    </div>
+    <div class="feature-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+        <line x1="9" y1="9" x2="9.01" y2="9"/>
+        <line x1="15" y1="9" x2="15.01" y2="9"/>
+      </svg>
+      <span>Free follow-up</span>
+    </div>
+    <div class="feature-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1" y="3" width="15" height="13" rx="2"/>
+        <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+        <circle cx="5.5" cy="18.5" r="2.5"/>
+        <circle cx="18.5" cy="18.5" r="2.5"/>
+      </svg>
+      <span>Medicine delivery</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       SECTION 3 — HEALTH ISSUE ICONS
+  ══════════════════════════════ -->
+  <section class="health-icons">
+    <div class="health-icon-item">
+      <div class="health-circle">
+        <img src="/petstoreassets/plussymbol.png" alt="checkup">
+      </div>
+      <span>General<br>Checkup</span>
+    </div>
+    <div class="health-icon-item">
+      <div class="health-circle">
+        <img src="/petstoreassets/dogillustration.png" alt="skinissue">
+      </div>
+      <span>Skin<br>issues</span>
+    </div>
+    <div class="health-icon-item">
+      <div class="health-circle">
+        <img src="/petstoreassets/dogvomitillustration.png" alt="digestiveissues">
+      </div>
+      <span>Digestive<br>issues</span>
+    </div>
+    <div class="health-icon-item">
+      <div class="health-circle">
+        <img src="/petstoreassets/dogpawillustration.png" alt="dogpawlimb">
+      </div>
+      <span>Paws &amp;<br>Limbs</span>
+    </div>
+    <div class="health-icon-item">
+      <div class="health-circle">
+        <img src="/petstoreassets/dognosetongueillustration.png" alt="dentalissues">
+      </div>
+      <span>Dental<br>issues</span>
+    </div>
+    <div class="health-icon-item">
+      <div class="health-circle">
+        <img src="/petstoreassets/rabbitears.png" alt="earissue">
+      </div>
+      <span>Ear<br>issues</span>
+    </div>
+    <div class="health-icon-item">
+      <div class="health-circle">
+       <img src="/petstoreassets/cateye.png" alt="eyeissues">
+      </div>
+      <span>Eye<br>issues</span>
+    </div>
+    <div class="health-icon-item">
+      <div class="health-circle">
+        <img src="/petstoreassets/dogweight.png" alt="nutrition">
+      </div>
+      <span>Nutrition</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       SECTION 4 — PET CARE PROMO
+  ══════════════════════════════ -->
+  <section class="petcare-promo">
+    <div class="petcare-card">
+      <img
+        src="/petstoreassets/dogandladycover.png"
+        onerror="this.style.background='#ddd'"
+        alt="Woman with Golden Retriever">
+    </div>
+    <p class="petcare-text">Get Stress-Free Pet Care from the comfort of your home</p>
+    <a href="consultation.html" class="btn-consult-now">Consult Now</a>
+  </section>
+
+  <!-- ══════════════════════════════
+       SECTION 5 — VET DOCTOR CARDS
+  ══════════════════════════════ -->
+  <section class="vet-section">
+    <h2 class="vet-section-title">Access our expert vets from anywhere</h2>
+    <div class="vet-cards">
+
+      <div class="vet-card">
+        <div class="vet-avatar">
+          <img
+            src="/petstoreassets/docprofilepic3.png"
+            onerror="this.style.background='#e8e8e8'"
+            alt="Dr. Ashitha Suresh">
+        </div>
+        <p class="vet-name">Dr. Ashitha Suresh</p>
+        <p class="vet-spec">Gynaecology &amp; Obstetrics | 8+<br>Years</p>
+        <p class="vet-qual">Veterinarian, MVSc PhD</p>
+      </div>
+
+      <div class="vet-card">
+        <div class="vet-avatar">
+          <img
+            src="/petstoreassets/docprofilepic2.png"
+            onerror="this.style.background='#e8e8e8'"
+            alt="Dr. Rashmi S">
+        </div>
+        <p class="vet-name">Dr. Rashmi S</p>
+        <p class="vet-spec">Gynaecology &amp; Obstetrics | 6+<br>Years</p>
+        <p class="vet-qual">MVSc PhD</p>
+      </div>
+
+      <div class="vet-card">
+        <div class="vet-avatar">
+          <img
+            src="/petstoreassets/docprofilepic.png"
+            onerror="this.style.background='#e8e8e8'"
+            alt="Dr. Anu GS">
+        </div>
+        <p class="vet-name">Dr. Anu GS</p>
+        <p class="vet-spec">General Medicine | 3+ Years<br>Associate Veterinarian, MVSc</p>
+        <p class="vet-qual"></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+   Footer section
+    ═══════════════════════════════ -->
+
+  <footer class="site-footer">
+
+    <!-- TOP LOGO -->
+    <div class="footer-logo">
+      <span class="paw-icon">🐾</span>
+      <span class="brand-name">PetPalooza</span>
+    </div>
+
+    <!-- GRID -->
+    <div class="footer-grid">
+
+      <!-- COL 1: PetPalooza links -->
+      <div class="footer-col col-brand">
+        <h4>PetPalooza</h4>
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Shop</a>
+        <a href="#">Blog</a>
+        <a href="#">FAQ</a>
+      </div>
+
+      <!-- COL 2: Categories -->
+      <div class="footer-col col-categories">
+        <h4>Categories</h4>
+        <a href="#">Dog</a>
+        <a href="#">Cat</a>
+        <a href="#">Fish</a>
+        <a href="#">Rats</a>
+        <a href="#">Rabbits</a>
+        <a href="#">Hamsters</a>
+        <a href="#">Guinea pigs</a>
+      </div>
+
+      <!-- COL 3: Support -->
+      <div class="footer-col col-support">
+        <h4>Support</h4>
+        <a href="#">Privacy policy</a>
+        <a href="#">Refund &amp; returns policy</a>
+        <a href="#">Shipping policy</a>
+        <a href="#">Terms &amp; conditions</a>
+      </div>
+
+      <!-- COL 4: Follow + Get in Touch -->
+      <div class="footer-col col-follow">
+
+        <div class="follow-row">
+          <span class="follow-heading">Follow</span>
+          <div class="social-icons">
+            <!-- Facebook -->
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="6" fill="#1877F2" />
+                <path d="M21 10h-3a1 1 0 00-1 1v3h4l-.5 4H17v9h-4v-9h-3v-4h3v-3a5 5 0 015-5h3v4z" fill="white" />
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="6" fill="url(#ig_grad)" />
+                <rect x="8" y="8" width="16" height="16" rx="5" stroke="white" stroke-width="1.8" fill="none" />
+                <circle cx="16" cy="16" r="4" stroke="white" stroke-width="1.8" fill="none" />
+                <circle cx="21.5" cy="10.5" r="1" fill="white" />
+                <defs>
+                  <linearGradient id="ig_grad" x1="0" y1="32" x2="32" y2="0">
+                    <stop offset="0%" stop-color="#f09433" />
+                    <stop offset="25%" stop-color="#e6683c" />
+                    <stop offset="50%" stop-color="#dc2743" />
+                    <stop offset="75%" stop-color="#cc2366" />
+                    <stop offset="100%" stop-color="#bc1888" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </a>
+            <!-- YouTube -->
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="6" fill="#FF0000" />
+                <path
+                  d="M25.5 11.5s-.25-1.75-1-2.5c-.95-1-2.02-1-2.5-1.05C19.5 7.8 16 7.8 16 7.8s-3.5 0-6 .15c-.5.05-1.55.05-2.5 1.05-.75.75-1 2.5-1 2.5S6.25 13.5 6.25 15.5v1.85c0 2 .25 4 .25 4s.25 1.75 1 2.5c.95 1 2.2.97 2.75 1.07 2 .19 8.5.19 8.5.19s3.5 0 6-.2c.5-.05 1.55-.05 2.5-1.05.75-.75 1-2.5 1-2.5s.25-2 .25-4V15.5c0-2-.25-4-.25-4zm-11.25 8.15V12.4l6.75 3.63-6.75 3.62z"
+                  fill="white" />
+              </svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="#" aria-label="WhatsApp">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="6" fill="#25D366" />
+                <path
+                  d="M16 6C10.48 6 6 10.48 6 16c0 1.85.5 3.58 1.37 5.07L6 26l5.07-1.34A9.94 9.94 0 0016 26c5.52 0 10-4.48 10-10S21.52 6 16 6zm5.2 13.8c-.22.6-1.28 1.14-1.76 1.18-.47.04-.48.36-3.04-.7-2.9-1.18-4.7-4.16-4.84-4.35-.14-.2-1.14-1.56-1.14-2.97 0-1.4.72-2.1 1-2.38.26-.28.56-.35.75-.35h.54c.17 0 .4-.06.62.5.22.58.76 1.97.83 2.11.07.14.12.3.02.48-.1.18-.15.3-.3.46-.14.16-.3.35-.42.47-.14.13-.29.28-.13.55.17.27.73 1.2 1.57 1.94 1.08.96 2 1.27 2.27 1.4.28.14.44.12.6-.07.17-.2.72-.84.91-1.12.2-.28.38-.23.64-.14.26.09 1.65.8 1.93.94.28.14.47.21.54.33.07.12.07.68-.15 1.27z"
+                  fill="white" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="git-section">
+          <h4>Get in Touch</h4>
+          <p>Call: +91-1234567890<br>Email:support@petpalooza.com</p>
+        </div>
+
+      </div>
+
+      <!-- COL 5: Subscribe -->
+      <div class="footer-col col-subscribe">
+        <h4>For Subscribe,</h4>
+        <input class="subscribe-input" type="email" placeholder="Email">
+        <button class="subscribe-btn">Subscribe Now</button>
+      </div>
+
+    </div>
+  </footer>
+</body>
+</html>

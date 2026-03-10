@@ -1,0 +1,733 @@
+/* ══════════════════════════════════════════════════
+   RESET
+══════════════════════════════════════════════════ */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #fff;
+    overflow-x: hidden;
+}
+
+/* ══════════════════════════════════════════════════
+   TOP CONTACT BAR  — light grey
+══════════════════════════════════════════════════ */
+.top-bar {
+    background: #f0f0f0;
+    border-bottom: 1px solid #ddd;
+    padding: 6px 52px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #333;
+}
+
+.top-bar a {
+    color: #333;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+/* ══════════════════════════════════════════════════
+   MAIN HEADER  — white
+══════════════════════════════════════════════════ */
+.main-header {
+    background: #1a56db;
+    padding: 10px 52px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    min-width: 108px;
+    text-decoration: none;
+
+}
+
+.logo-text {
+    font-size: 15px;
+    font-weight: 900;
+    color: #f6f6f6;
+    margin-top: 3px;
+    letter-spacing: .2px;
+}
+
+/* Search */
+.search-wrap {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: #f6f6f6;
+    border-radius: 28px;
+    padding: 9px 20px;
+    width: 410px;
+    gap: 9px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    color: #262626;
+    font-family: 'Nunito', sans-serif;
+    background: transparent;
+}
+
+.search-bar ::placeholder {
+    color: #262626;
+    font-weight: 500;
+}
+
+/* Right links + icons */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.hlink {
+    position: relative;
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #f6f6f6;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.hlink.active {
+    color: #dde019;
+    font-weight: bold;
+}
+
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #f6f6f6;
+    font-family: 'Nunito', sans-serif;
+}
+
+.icon {
+    margin-left: 10px;
+}
+
+.bx-user-circle {
+    font-size: 18px;
+    position: absolute;
+    right: 40px;
+    top: 1px;
+}
+
+.bx-cart-alt {
+    font-size: 17px;
+    position: absolute;
+    right: 30px;
+    top: 1px;
+}
+
+.badge-1 {
+    /* position: absolute; */
+    background-color: rgb(240, 250, 47);
+    border-radius: 50px;
+    width: 15px;
+    height: 15px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin: -5px 0 0 -8px;
+}
+
+.cart-wrap {
+    /* position: relative;  */
+    display: inline-flex;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -7px;
+    right: -8px;
+    background: #f5c100;
+    color: #fff;
+    font-size: 9.5px;
+    font-weight: 900;
+    border-radius: 50%;
+    width: 17px;
+    height: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ══════════════════════════════════════════════════
+   NAV BAR  — blue #1a56db, centered links
+══════════════════════════════════════════════════ */
+.nav-bar {
+    background: #1a56db;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-bar a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 13px 18px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 14.5px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.nav-bar a.active {
+    color: #dde019;
+}
+
+.nav-bar a svg {
+    width: 12px;
+    height: 12px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2.8;
+}
+
+.nav-bar a:hover {
+    background: rgba(255, 255, 255, .1);
+}
+
+/* ══════════════════════
+     BREADCRUMB
+  ══════════════════════ */
+.breadcrumb {
+    padding: 14px 80px;
+    font-size: 14px;
+    color: #7c7e83;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+    font-weight: 550;
+    margin-top: 10px;
+}
+
+.breadcrumb-row {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.breadcrumb a {
+    color: #6B7280;
+    text-decoration: none;
+}
+
+.breadcrumb span {
+    color: #202021;
+}
+
+/* ══════════════════════════════════════════════
+   SECTION 1 — HERO BANNER
+══════════════════════════════════════════════ */
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  display: flex;
+  overflow: hidden;
+  margin-top: 0;
+}
+
+.hero-dog {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  flex-shrink: 0;
+}
+
+.hero-dog-left {
+  object-position: center 30%;
+}
+
+.hero-dog-right {
+  object-position: center 20%;
+}
+
+/* Blue circle centred over the hero */
+.hero-logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: #1a35f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  z-index: 5;
+  /* Slight bottom overflow into services panel */
+  margin-top: 20px;
+}
+
+.hero-logo-paws {
+  font-size: 42px;
+  line-height: 1;
+}
+
+.hero-logo-name {
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+/* ══════════════════════════════════════════════
+   SECTION 2 — SERVICES PANEL
+══════════════════════════════════════════════ */
+.services-panel-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 64px;
+  /* Overlap hero slightly */
+  margin-top: -60px;
+  position: relative;
+  z-index: 10;
+  padding-bottom: 24px;
+}
+
+.services-panel {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 2px 5px 5px rgba(67, 67, 67, 0.343);
+  border: 1px solid #1c1c1c;
+  padding: 36px 40px 40px;
+  display: flex;
+  gap: 18px;
+  align-items: stretch;
+  width: 100%;
+  max-width: 1140px;
+  
+}
+
+/* Each service tile */
+.service-tile {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.service-icon-box {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #90ee90;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.service-tile span {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111;
+  text-align: center;
+  line-height: 1.3;
+}
+
+/* ══════════════════════════════════════════════
+   SECTION 3 — PET SERVICES DESCRIPTION
+══════════════════════════════════════════════ */
+.pet-services-desc {
+  background: #90ee90;
+  padding: 48px 64px;
+}
+
+.desc-inner {
+  max-width: 780px;
+}
+
+.pet-services-desc h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.pet-services-desc p {
+  font-size: 15px;
+  color: #111;
+  line-height: 1.7;
+}
+
+/* ══════════════════════════════════════════════
+   SECTION 4 — PROMOTION GRID
+══════════════════════════════════════════════ */
+.promo-grid {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  margin: 0 64px;
+  margin-top: 32px;
+  overflow: hidden;
+  height: 300px;
+}
+
+/* Left blue card */
+.promo-card {
+  flex: 0 0 calc(50% - 230px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 32px;
+  text-align: center;
+  gap: 20px;
+}
+
+.promo-blue {
+  background: #1a35f0;
+}
+
+.promo-blue .left-title,.right-title {
+  font-size: 26px;
+  font-weight: 800;
+  font-style: bold;
+}
+.promo-blue .left-title, .left-text{
+    color: #fff;
+}
+
+.promo-blue .left-text,.right-text {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+
+/* White Book Now button */
+.btn-white {
+  background: #fff;
+  color: #111;
+  border: none;
+  border-radius: 36px;
+  padding: 13px 38px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Centre image */
+.promo-center-img {
+  flex: 0 0 430px;
+  overflow: hidden;
+}
+
+.promo-center-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Right green card */
+.promo-green {
+  background: #90ee90;
+}
+
+.promo-green h3 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #111;
+}
+
+.promo-green p {
+  font-size: 14px;
+  color: #111;
+  line-height: 1.55;
+}
+
+/* Blue Get Details button */
+.btn-blue-solid {
+  background: #1a35f0;
+  color: #fff;
+  border: none;
+  border-radius: 36px;
+  padding: 13px 36px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ══════════════════════════════════════════════
+   SECTION 5 — OFFER CARDS
+══════════════════════════════════════════════ */
+.offer-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 50px 100px;
+}
+
+.offer-card {
+  border: 1.5px solid #383737;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  min-height: 250px;
+  width: 80%;
+}
+
+/* Placeholder for missing image at top of offer card */
+
+.offer-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 32px 32px;
+  text-align: center;
+  gap: 25px;
+}
+
+.offer-text {
+  font-size: 15px;
+  color: #111;
+  line-height: 1.65;
+  font-weight: 600;
+}
+
+/* Reuse .btn-blue-solid for offer buttons */
+.offer-body .btn-blue-solid {
+  width: auto;
+  min-width: 160px;
+}
+
+
+/* ══════════════════════════════
+     FOOTER
+  ══════════════════════════════ */
+.site-footer {
+    background: #1a56db;
+    padding: 44px 64px 52px;
+    color: #ffffff;
+    width: 100%;
+}
+
+/* ── TOP LOGO ── */
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 36px;
+    gap: 2px;
+}
+
+.footer-logo .paw-icon {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.footer-logo .brand-name {
+    font-size: 17px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 1.3;
+}
+
+/* ── GRID ── */
+.footer-grid {
+    display: flex;
+    gap: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+/* ── SHARED COLUMN STYLES ── */
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-col h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 18px;
+    line-height: 1.3;
+}
+
+.footer-col a,
+.footer-col p,
+.footer-col span {
+    font-size: 14.5px;
+    font-weight: 400;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.footer-col a:last-child,
+.footer-col p:last-child {
+    margin-bottom: 0;
+}
+
+/* ── COL 1: PetPalooza ── */
+.col-brand {
+    min-width: 140px;
+}
+
+/* ── COL 2: Categories ── */
+.col-categories {
+    min-width: 140px;
+}
+
+/* ── COL 3: Support ── */
+.col-support {
+    min-width: 180px;
+}
+
+/* ── COL 4: Follow + Get in Touch ── */
+.col-follow {
+    min-width: 260px;
+}
+
+.follow-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.follow-heading {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-right: 4px;
+    white-space: nowrap;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+    line-height: 1;
+}
+
+.social-icons svg {
+    width: 30px;
+    height: 30px;
+}
+
+.git-section h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.git-section p {
+    font-size: 14.5px;
+    color: #ffffff;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ── COL 5: Subscribe ── */
+.col-subscribe {
+    min-width: 220px;
+}
+
+.col-subscribe h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.subscribe-input {
+    width: 100%;
+    padding: 12px 16px;
+    background: #e8e8e8;
+    border: none;
+    outline: none;
+    font-size: 14.5px;
+    color: #555;
+    margin-bottom: 10px;
+    border-radius: 2px;
+}
+
+.subscribe-input::placeholder {
+    color: #888;
+}
+
+.subscribe-btn {
+    width: 100%;
+    padding: 12px 16px;
+    background: #e8e8e8;
+    border: none;
+    font-size: 14.5px;
+    font-weight: 500;
+    color: #1a1a1a;
+    cursor: pointer;
+    border-radius: 2px;
+    text-align: center;
+}

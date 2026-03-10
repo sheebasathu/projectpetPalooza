@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetPalooza – Pet Supply Store</title>
+    <link rel="stylesheet" href="prodzoe.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+     <!-- ═══════════════════════════════
+     TOP CONTACT BAR
+═══════════════════════════════ -->
+  <div class="top-bar">
+    <a href="#">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.2"
+        stroke-linecap="round">
+        <path d="M22 16.92v3a2 2 0 01-2.18 2
+               19.79 19.79 0 01-8.63-3.07
+               A19.5 19.5 0 013.07 9.81
+               19.79 19.79 0 01.12 1.18 2 2 0 012.1 0h3
+               a2 2 0 012 1.72c.13.96.36 1.9.7 2.81
+               a2 2 0 01-.45 2.11L6.14 7.9
+               a16 16 0 006.97 6.97l1.27-1.27
+               a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7
+               A2 2 0 0122 16.92z" />
+      </svg>
+      +91-1234567890
+    </a>
+    <a href="#">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.2"
+        stroke-linecap="round">
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+        <polyline points="22,6 12,13 2,6" />
+      </svg>
+      Support@petpalooza.com
+    </a>
+  </div>
+
+  <!-- ═══════════════════════════════
+     MAIN HEADER  (white)
+═══════════════════════════════ -->
+  <div class="main-header">
+
+    <!-- LOGO: two paw prints, green→brown gradient -->
+    <a class="logo" href="#">
+      <svg width="66" height="42" viewBox="0 0 130 48" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="pg1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#25c922" />
+            <stop offset="100%" stop-color="#de842a" />
+          </linearGradient>
+          <linearGradient id="pg2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#25c922" />
+            <stop offset="100%" stop-color="#de842a" />
+          </linearGradient>
+        </defs>
+        <!-- Paw 1 -->
+        <g>
+          <ellipse cx="32" cy="34" rx="13" ry="10" fill="url(#pg1)" />
+          <ellipse cx="20" cy="24" rx="6" ry="7.5" fill="url(#pg1)" />
+          <ellipse cx="32" cy="18" rx="6" ry="7.5" fill="url(#pg1)" />
+          <ellipse cx="44" cy="24" rx="6" ry="7.5" fill="url(#pg1)" />
+          <ellipse cx="25" cy="13" rx="4.5" ry="5.5" fill="url(#pg1)" />
+        </g>
+        <!-- Paw 2 -->
+        <g transform="translate(60,2)">
+          <ellipse cx="32" cy="34" rx="13" ry="10" fill="url(#pg2)" />
+          <ellipse cx="20" cy="24" rx="6" ry="7.5" fill="url(#pg2)" />
+          <ellipse cx="32" cy="18" rx="6" ry="7.5" fill="url(#pg2)" />
+          <ellipse cx="44" cy="24" rx="6" ry="7.5" fill="url(#pg2)" />
+          <ellipse cx="25" cy="13" rx="4.5" ry="5.5" fill="url(#pg2)" />
+        </g>
+      </svg>
+      <span class="logo-text">PetPalooza</span>
+    </a>
+    <!-- SEARCH BAR -->
+    <div class="search-wrap">
+      <div class="search-bar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#262626" stroke-width="2.5">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="text" placeholder="Search for products">
+      </div>
+    </div>
+
+    <!-- RIGHT NAV + ICONS -->
+    <div class="header-right">
+      <a href="Home.html" class="hlink">Home</a>
+      <a href="About.html" class="hlink">About</a>
+      <a href="Contact.html" class="hlink">Contact</a>
+
+      <a href="login.html" class="hlink icon">
+        <i class="bx bx-user-circle"></i> Login
+      </a>
+    
+      <div class="cart-wrap">
+        <a href="cart.html" class="hlink icon">
+          <i class="bx bx-cart-alt"></i>
+          Cart
+        </a>
+        <span class="badge-1">1</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════
+     NAV BAR  — blue, centered
+═══════════════════════════════ -->
+  <nav class="nav-bar">
+    <a href="dogpage.html">Dog
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+        <polyline points="6 9 12 15 18 9" />
+      </svg>
+    </a>
+    <a href="catpage.html">Cat
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+        <polyline points="6 9 12 15 18 9" />
+      </svg>
+    </a>
+    <a href="smallpets.html">Small pets
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+        <polyline points="6 9 12 15 18 9" />
+      </svg>
+    </a>
+    <a href="petservice.html">Pet Service
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+        <polyline points="6 9 12 15 18 9" />
+      </svg>
+    </a>
+    <a href="#">Shop by Brand
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+        <polyline points="6 9 12 15 18 9" />
+      </svg>
+    </a>
+    <a href="#">Shop by Breed
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+        <polyline points="6 9 12 15 18 9" />
+      </svg>
+    </a>
+    <a href="consultvet.html">Consult a Vet</a>
+  </nav>
+
+   <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <div class="breadcrumb-row">
+      <a href="Home.html">Home</a>
+          <a href="dogpage.html">/ Dog</a>
+          <span>/ Turkey, Chickpea &amp; Sweet Potato | Small Breed 2Kg</span>
+          <a href="cart.html">/ Cart</a>
+    </div>
+  </div>
+<!-- ══ SECTION 1: PRODUCT HERO ══ -->
+<div class="product-section">
+
+  <!-- Left gallery -->
+  <div class="product-gallery">
+    <div class="main-image-wrap">
+        <img src="/petstoreassets/zoemain.jpg" alt="zoe">
+    </div>
+    <div class="dots">
+      <span class="dot active"></span><span class="dot"></span>
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+    </div>
+    <div class="thumbnails">
+      <div class="thumb-wrap"><img src="/petstoreassets/zoeproductimg.png" alt=""></div>
+      <div class="thumb-wrap"><img src="/petstoreassets/zoebackproductimg.png" alt=""></div>
+      <div class="thumb-wrap"><img src="/petstoreassets/DogFood_Small_92921_TurkeySweetPotato_Callouts_1500px-1200x1200.png" alt=""></div>
+      <div class="thumb-wrap"><img src="/petstoreassets/DogFood_Small_92921_TurkeySweetPotato_KibbleSize_1500px-1200x1200.png" alt=""></div>
+      <div class="thumb-arrow"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+    </div>
+  </div>
+
+  <!-- Right product info -->
+  <div class="product-info">
+    <h1>Turkey, Chickpea &amp; Sweet Potato | Small Breed 2Kg</h1>
+    <p class="info-line"><strong>Coupon code:</strong> 92921</p>
+    <p class="info-line"><strong>Brand:</strong> Zoe</p>
+    <p class="product-desc">Quality sources of protein, including turkey and eggs, are at the foundation of this recipe. It's what they are paired with, that makes Zoë different. From "superfoods" like quinoa and berries to healthy fats and probiotics, Zoë dog food is created with carefully selected ingredients to offer pet parents a healthier option and pets a flavorful dish they can enjoy.</p>
+    <ul class="bullet-list">
+      <li>MADE IN CANADA</li>
+      <li>HEALTHY GRAINS: Quinoa, oats &amp; barle</li>
+    </ul>
+    <div class="import-info">
+      <p>Importer name- Maple pets international pvt ltd</p>
+      <p>Impoter Address- 792,Dwarkapuri, Indore (M.P.)</p>
+      <p>Per gram price- 0.849₹</p>
+      <p>Manufactured by- Omni pet nutrition BC,CANADA</p>
+    </div>
+    <div class="mrp-row">
+      <span class="mrp-label">MRP: </span>
+      <span class="mrp-price">₹ 1,899.00</span>
+      <span class="tax-note"> Inclusive of all taxes</span>
+    </div>
+    <div class="size-row">
+      <span class="size-label">Available Size:</span>
+      <button class="size-btn">1kg</button>
+      <button class="size-btn active">2kg</button>
+    </div>
+    <div class="qty-row">
+      <span class="qty-label">Quantity:</span>
+      <div class="qty-stepper">
+        <button>&#8722;</button>
+        <span>1</span>
+        <button>&#43;</button>
+      </div>
+    </div>
+    <div class="action-btns">
+      <button class="btn-add">Add to cart</button>
+      <button class="btn-buy">Buy Now</button>
+    </div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ══ SECTION 2: PRODUCT DESCRIPTION ══ -->
+<div class="desc-section">
+
+  <!-- Left text -->
+  <div class="desc-text">
+    <h2>Product Description</h2>
+    <div class="desc-block">
+      <h4>Fresh Dog Food</h4>
+      <h4>Small Breed Dog Food, Turkey, Chickpea &amp; Sweet Potato</h4>
+      <p>Quality, Canadian sources of protein, including fresh turkey, turkey meal and eggs, are at the foundation of our recipe.</p>
+    </div>
+    <div class="desc-block">
+      <h4>Flaxseed, chia seed, salmon oil for healthy skin &amp; coat</h4>
+      <p>This powerful combination of salmon oil, chia &amp; flax ensures a diet rich in omega-3 fatty acids to help your dog maintain a healthy skin &amp; coat.</p>
+    </div>
+    <div class="desc-block">
+      <h4>Prebiotics &amp; probiotics for a healthy digestive system</h4>
+      <p>Prebiotics &amp; probiotics, along with ingredients rich in dietary fiber such as sweet potatoes, black beans, oats and barley, help support a healthy digestive system.</p>
+    </div>
+    <div class="desc-block">
+      <h4>Rich in antioxidants to support a healthy immune system</h4>
+      <p>Berries and carrots, loaded with antioxidants and phytonutrients, along with vitamins and minerals help support a healthy immune system.</p>
+    </div>
+    <div class="desc-block">
+      <p><strong>Zoe Small Breed Dog Food</strong></p>
+      <p style="margin-top:6px;">This dry dog food made with fresh deboned turkey is loaded with protein, is rich in fiber which helps maintain normal blood sugar level, and is loaded with antioxidants, vitamins and minerals. Zoe, believe in growing old with our pets, so our recipe is loaded with ingredients that are rich in antioxidants, phytonutrients, vitamins and minerals to make sure they live a long and healthy life. How can this get possibly better? Zoe food is made in Canada and it's all natural. There's something about turkey that's just so simple yet so tasty, comforting and satisfying. We've combined these quality proteins with super foods like sweet potato, flax seeds, chia seeds, blueberries and cranberries. This recipe combines Turkey and Chickpea, two excellent sources of proteins, and vitamin-rich ingredients like sweet potato and buckwheat. Add ancient grains to the mix like flax seeds, chia seeds and salmon oil that will leave your pet's skin and coat soft and shiny (so you can pet and scratch your better half till his heart's content).</p>
+    </div>
+  </div>
+
+  <!-- Right: dog image + orange infographic -->
+  <div class="desc-right">
+    <div class="desc-dog-col">
+      <img src="/petstoreassets/zoedogfoodpromosidebarimg.jpg">
+    </div>
+  </div>
+</div> 
+
+<hr class="section-divider">
+
+<!-- ══ SECTION 3: CUSTOMER REVIEWS ══ -->
+<div class="reviews-section">
+
+  <!-- Left: rating summary -->
+  <div class="ratings-left">
+    <h3>Customer Reviews</h3>
+    <div class="overall-block">
+      <div class="stars-row">
+        <span class="s-empty">☆</span><span class="s-empty">☆</span>
+        <span class="s-empty">☆</span><span class="s-empty">☆</span><span class="s-empty">☆</span>
+      </div>
+      <span class="review-count">0 reviews</span>
+    </div>
+    <div class="rating-bars">
+      <div class="bar-row">
+        <div class="bar-stars">
+          <span class="s-filled" style="font-size:15px">★</span><span class="s-filled" style="font-size:15px">★</span>
+          <span class="s-filled" style="font-size:15px">★</span><span class="s-filled" style="font-size:15px">★</span>
+          <span class="s-filled" style="font-size:15px">★</span>
+        </div>
+        <div class="bar-wrap"><div class="bar-fill"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-stars">
+          <span class="s-filled" style="font-size:15px">★</span><span class="s-filled" style="font-size:15px">★</span>
+          <span class="s-filled" style="font-size:15px">★</span><span class="s-filled" style="font-size:15px">★</span>
+          <span class="s-empty" style="font-size:15px">☆</span>
+        </div>
+        <div class="bar-wrap"><div class="bar-fill"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-stars">
+          <span class="s-filled" style="font-size:15px">★</span><span class="s-filled" style="font-size:15px">★</span>
+          <span class="s-filled" style="font-size:15px">★</span><span class="s-empty" style="font-size:15px">☆</span>
+          <span class="s-empty" style="font-size:15px">☆</span>
+        </div>
+        <div class="bar-wrap"><div class="bar-fill"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-stars">
+          <span class="s-filled" style="font-size:15px">★</span><span class="s-filled" style="font-size:15px">★</span>
+          <span class="s-empty" style="font-size:15px">☆</span><span class="s-empty" style="font-size:15px">☆</span>
+          <span class="s-empty" style="font-size:15px">☆</span>
+        </div>
+        <div class="bar-wrap"><div class="bar-fill"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-stars">
+          <span class="s-filled" style="font-size:15px">★</span><span class="s-empty" style="font-size:15px">☆</span>
+          <span class="s-empty" style="font-size:15px">☆</span><span class="s-empty" style="font-size:15px">☆</span>
+          <span class="s-empty" style="font-size:15px">☆</span>
+        </div>
+        <div class="bar-wrap"><div class="bar-fill"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right: review form -->
+  <div class="review-form">
+    <h4>Be the first to review "Turkey, Chickpea &amp; Sweet Potato | Small Breed 2Kg"</h4>
+    <p class="note">Your email address will not be published. Required fields are marked<span class="req">*</span></p>
+
+    <div class="fgroup">
+      <label>Your Rating <span class="req">*</span></label>
+      <div class="star-pick">
+        <span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span>
+      </div>
+    </div>
+    <div class="fgroup">
+      <label>Your Review <span class="req">*</span></label>
+      <textarea></textarea>
+    </div>
+    <div class="fgroup">
+      <label>Your Name <span class="req">*</span></label>
+      <input type="text">
+    </div>
+    <div class="fgroup">
+      <label>Your Email <span class="req">*</span></label>
+      <input type="email">
+    </div>
+    <div class="check-row">
+      <input type="checkbox" id="save-me">
+      <label for="save-me">Save my name, email, and website in this browser for the next time I comment.</label>
+    </div>
+    <button class="btn-submit">Submit</button>
+  </div>
+</div>
+
+<!-- ══ SECTION 4: RECOMMENDATIONS ══ -->
+<div class="recommendations">
+  <div class="reco-row">
+
+    <!-- You might like -->
+    <div class="you-might">
+      <h3 class="reco-title">You might like</h3>
+      <div class="featured-card">
+        <img src="/petstoreassets/rawbiteshen.png" class="fi" alt="Raw Bites">
+        <!-- <div class="reco-img-placeholder" style="height:150px;">Product Image</div> -->
+        <div class="fname">Raw Bites Organic Dehydrated - Chicken Jerky</div>
+        <div class="fsub">Premium Dogs Treats</div>
+        <div class="fprice">₹ 299</div>
+        <div><span class="size-tag">60g</span></div>
+        <button class="btn-add-sm">Add to cart</button>
+      </div>
+    </div>
+
+    <!-- Recently viewed -->
+    <div class="recently-viewed">
+      <h3 class="reco-title">Recently viewed products</h3>
+      <div class="reco-products">
+
+        <div class="reco-card">
+          <img src="/petstoreassets/nativepet.png" alt="nativepet">
+          <div class="rname">Native Pet Calm Chews for Dogs - Anxiety &amp; Calming Supplement</div>
+          <div class="rstars">
+            <span class="s-filled">★</span><span class="s-filled">★</span>
+            <span class="s-filled">★</span><span class="s-filled">★</span><span class="s-filled">★</span>
+          </div>
+          <div class="rprice">₹ 299</div>
+        </div>
+
+        <div class="reco-card">
+          <img src="/petstoreassets/calmingbitesorange.png" alt="zestypaws">
+          <div class="rname">Zesty Paws Advanced Calming Bites for Dogs</div>
+          <div class="rstars">
+            <span class="s-filled">★</span><span class="s-filled">★</span>
+            <span class="s-filled">★</span><span class="s-filled">★</span><span class="s-empty">☆</span>
+          </div>
+          <div class="rprice">₹ 309</div>
+        </div>
+
+        <div class="reco-card">
+          <img src="/petstoreassets/vetiq.png" alt="vetiq" height="212px">
+          <div class="rname">VetIQ Calming - 60 Count</div>
+          <div class="rstars">
+            <span class="s-filled">★</span><span class="s-filled">★</span>
+            <span class="s-filled">★</span><span class="s-filled">★</span><span class="s-filled">★</span>
+          </div>
+          <div class="rprice">₹ 459</div>
+        </div>
+
+        <div class="reco-card">
+         <img src="/petstoreassets/pethonesty.png" alt="pethonesty">
+          <div class="rname">Pet Honesty Hemp Calming Max Strength Soft Chews</div>
+          <div class="rstars">
+            <span class="s-filled">★</span><span class="s-filled">★</span>
+            <span class="s-filled">★</span><span class="s-filled">★</span><span class="s-empty">☆</span>
+          </div>
+          <div class="rprice">₹ 599</div>
+        </div>
+
+        <div class="reco-next-btn">
+          <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </div>
+
+      <div class="view-all-row">
+        <button class="btn-view-all">View all</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- ═══════════════════════════════
+   Footer section
+    ═══════════════════════════════ -->
+
+  <footer class="site-footer">
+
+    <!-- TOP LOGO -->
+    <div class="footer-logo">
+      <span class="paw-icon">🐾</span>
+      <span class="brand-name">PetPalooza</span>
+    </div>
+
+    <!-- GRID -->
+    <div class="footer-grid">
+
+      <!-- COL 1: PetPalooza links -->
+      <div class="footer-col col-brand">
+        <h4>PetPalooza</h4>
+        <a href="#">About Us</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Shop</a>
+        <a href="#">Blog</a>
+        <a href="#">FAQ</a>
+      </div>
+
+      <!-- COL 2: Categories -->
+      <div class="footer-col col-categories">
+        <h4>Categories</h4>
+        <a href="#">Dog</a>
+        <a href="#">Cat</a>
+        <a href="#">Fish</a>
+        <a href="#">Rats</a>
+        <a href="#">Rabbits</a>
+        <a href="#">Hamsters</a>
+        <a href="#">Guinea pigs</a>
+      </div>
+
+      <!-- COL 3: Support -->
+      <div class="footer-col col-support">
+        <h4>Support</h4>
+        <a href="#">Privacy policy</a>
+        <a href="#">Refund &amp; returns policy</a>
+        <a href="#">Shipping policy</a>
+        <a href="#">Terms &amp; conditions</a>
+      </div>
+
+      <!-- COL 4: Follow + Get in Touch -->
+      <div class="footer-col col-follow">
+
+        <div class="follow-row">
+          <span class="follow-heading">Follow</span>
+          <div class="social-icons">
+            <!-- Facebook -->
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="6" fill="#1877F2" />
+                <path d="M21 10h-3a1 1 0 00-1 1v3h4l-.5 4H17v9h-4v-9h-3v-4h3v-3a5 5 0 015-5h3v4z" fill="white" />
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="6" fill="url(#ig_grad)" />
+                <rect x="8" y="8" width="16" height="16" rx="5" stroke="white" stroke-width="1.8" fill="none" />
+                <circle cx="16" cy="16" r="4" stroke="white" stroke-width="1.8" fill="none" />
+                <circle cx="21.5" cy="10.5" r="1" fill="white" />
+                <defs>
+                  <linearGradient id="ig_grad" x1="0" y1="32" x2="32" y2="0">
+                    <stop offset="0%" stop-color="#f09433" />
+                    <stop offset="25%" stop-color="#e6683c" />
+                    <stop offset="50%" stop-color="#dc2743" />
+                    <stop offset="75%" stop-color="#cc2366" />
+                    <stop offset="100%" stop-color="#bc1888" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </a>
+            <!-- YouTube -->
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="6" fill="#FF0000" />
+                <path
+                  d="M25.5 11.5s-.25-1.75-1-2.5c-.95-1-2.02-1-2.5-1.05C19.5 7.8 16 7.8 16 7.8s-3.5 0-6 .15c-.5.05-1.55.05-2.5 1.05-.75.75-1 2.5-1 2.5S6.25 13.5 6.25 15.5v1.85c0 2 .25 4 .25 4s.25 1.75 1 2.5c.95 1 2.2.97 2.75 1.07 2 .19 8.5.19 8.5.19s3.5 0 6-.2c.5-.05 1.55-.05 2.5-1.05.75-.75 1-2.5 1-2.5s.25-2 .25-4V15.5c0-2-.25-4-.25-4zm-11.25 8.15V12.4l6.75 3.63-6.75 3.62z"
+                  fill="white" />
+              </svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="#" aria-label="WhatsApp">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="6" fill="#25D366" />
+                <path
+                  d="M16 6C10.48 6 6 10.48 6 16c0 1.85.5 3.58 1.37 5.07L6 26l5.07-1.34A9.94 9.94 0 0016 26c5.52 0 10-4.48 10-10S21.52 6 16 6zm5.2 13.8c-.22.6-1.28 1.14-1.76 1.18-.47.04-.48.36-3.04-.7-2.9-1.18-4.7-4.16-4.84-4.35-.14-.2-1.14-1.56-1.14-2.97 0-1.4.72-2.1 1-2.38.26-.28.56-.35.75-.35h.54c.17 0 .4-.06.62.5.22.58.76 1.97.83 2.11.07.14.12.3.02.48-.1.18-.15.3-.3.46-.14.16-.3.35-.42.47-.14.13-.29.28-.13.55.17.27.73 1.2 1.57 1.94 1.08.96 2 1.27 2.27 1.4.28.14.44.12.6-.07.17-.2.72-.84.91-1.12.2-.28.38-.23.64-.14.26.09 1.65.8 1.93.94.28.14.47.21.54.33.07.12.07.68-.15 1.27z"
+                  fill="white" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="git-section">
+          <h4>Get in Touch</h4>
+          <p>Call: +91-1234567890<br>Email:support@petpalooza.com</p>
+        </div>
+
+      </div>
+
+      <!-- COL 5: Subscribe -->
+      <div class="footer-col col-subscribe">
+        <h4>For Subscribe,</h4>
+        <input class="subscribe-input" type="email" placeholder="Email">
+        <button class="subscribe-btn">Subscribe Now</button>
+      </div>
+
+    </div>
+  </footer>
+</body>
+</html>

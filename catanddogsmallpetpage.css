@@ -1,0 +1,770 @@
+/* ══════════════════════════════════════════════════
+   RESET
+══════════════════════════════════════════════════ */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #fff;
+    overflow-x: hidden;
+}
+
+/* ══════════════════════════════════════════════════
+   TOP CONTACT BAR  — light grey
+══════════════════════════════════════════════════ */
+.top-bar {
+    background: #f0f0f0;
+    border-bottom: 1px solid #ddd;
+    padding: 6px 52px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #333;
+}
+
+.top-bar a {
+    color: #333;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+/* ══════════════════════════════════════════════════
+   MAIN HEADER  — white
+══════════════════════════════════════════════════ */
+.main-header {
+    background: #1a56db;
+    padding: 10px 52px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    min-width: 108px;
+    text-decoration: none;
+
+}
+
+.logo-text {
+    font-size: 15px;
+    font-weight: 900;
+    color: #f6f6f6;
+    margin-top: 3px;
+    letter-spacing: .2px;
+}
+
+/* Search */
+.search-wrap {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: #f6f6f6;
+    border-radius: 28px;
+    padding: 9px 20px;
+    width: 410px;
+    gap: 9px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    color: #262626;
+    font-family: 'Nunito', sans-serif;
+    background: transparent;
+}
+
+.search-bar ::placeholder {
+    color: #262626;
+    font-weight: 500;
+}
+
+/* Right links + icons */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.hlink {
+    position: relative;
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #f6f6f6;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.hlink.active {
+    color: #dde019;
+    font-weight: bold;
+}
+
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #f6f6f6;
+    font-family: 'Nunito', sans-serif;
+}
+
+.icon {
+    margin-left: 10px;
+}
+
+.bx-user-circle {
+    font-size: 18px;
+    position: absolute;
+    right: 40px;
+    top: 1px;
+}
+
+.bx-cart-alt {
+    font-size: 17px;
+    position: absolute;
+    right: 30px;
+    top: 1px;
+}
+
+.badge-1 {
+    /* position: absolute; */
+    background-color: rgb(240, 250, 47);
+    border-radius: 50px;
+    width: 15px;
+    height: 15px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin: -5px 0 0 -8px;
+}
+
+.cart-wrap {
+    /* position: relative;  */
+    display: inline-flex;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -7px;
+    right: -8px;
+    background: #f5c100;
+    color: #fff;
+    font-size: 9.5px;
+    font-weight: 900;
+    border-radius: 50%;
+    width: 17px;
+    height: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ══════════════════════════════════════════════════
+   NAV BAR  — blue #1a56db, centered links
+══════════════════════════════════════════════════ */
+.nav-bar {
+    background: #1a56db;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-bar a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 13px 18px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 14.5px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.nav-bar a.active {
+    color: #dde019;
+}
+
+.nav-bar a svg {
+    width: 12px;
+    height: 12px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2.8;
+}
+
+.nav-bar a:hover {
+    background: rgba(255, 255, 255, .1);
+}
+
+/* ══════════════════════
+     BREADCRUMB
+  ══════════════════════ */
+.breadcrumb {
+    padding: 14px 80px;
+    font-size: 14px;
+    color: #7c7e83;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+    font-weight: 550;
+    margin-top: 10px;
+}
+
+.breadcrumb-row {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.breadcrumb a {
+    color: #6B7280;
+    text-decoration: none;
+}
+
+.breadcrumb span {
+    color: #202021;
+}
+
+/* ════════════════════════════════════
+     5.  FILTER + SORT ROW  (outside main layout so spans full width)
+  ════════════════════════════════════ */
+.filter-sort-row {
+    display: flex;
+    align-items: flex-start;
+    padding: 18px 56px 0;
+    position: relative;
+}
+
+.filter-btn,
+.sort-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1.5px solid #b8b8b8;
+    border-radius: 8px;
+    background: #fff;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1a1a1a;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.filter-btn svg,
+.sort-btn svg {
+    width: 15px;
+    height: 15px;
+    stroke: #333;
+    fill: none;
+    stroke-width: 2;
+}
+
+/* "Cat" title: absolutely centred between the two buttons */
+.page-cat-title {
+    position: absolute;
+    left: 30%;
+    transform: translateX(-50%);
+    top: 18px;
+    /* border-bottom: 2.5px solid #1a1a1a; */
+}
+
+.page-cat-title h1 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #1a1a1a;
+    padding-bottom: 7px;
+    min-width: 64px;
+    text-align: left;
+}
+
+.horizontal-line {
+    width: 71%;
+    margin: 20px 0 0 390px;
+    border: 1px solid #616161;
+}
+
+
+/* Sort btn pushed to far right */
+.sort-btn {
+    margin-left: auto;
+}
+
+/* ════════════════════════════════════
+     6.  MAIN 2-COL LAYOUT
+  ════════════════════════════════════ */
+.main-layout {
+    display: flex;
+    gap: 0;
+    padding: 22px 56px 40px;
+    align-items: flex-start;
+}
+
+/* ── LEFT SIDEBAR ── */
+.sidebar {
+    flex: 0 0 320px;
+    padding-right: 30px;
+    height: 480px;
+    
+}
+
+.sidebar-heading {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    color: #111;
+}
+
+.deal-card {
+    margin-bottom: 20px;
+}
+
+.deal-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    background: #e0dbd4;
+}
+
+.deal-img-fallback {
+    width: 100%;
+    height: 185px;
+    border-radius: 10px;
+    background: #ddd;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    color: #bbb;
+}
+
+.deal-info {
+    padding: 9px 0 0;
+}
+
+.deal-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 3px;
+}
+
+.deal-desc {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.45;
+}
+
+/* ── PRODUCT GRID ── */
+.product-area {
+    flex: 1;
+    min-width: 0;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10;
+    /* gaps handled with borders / outline trick */
+}
+
+.product-card {
+    border: 1.5px solid #4b4b4b;
+    background: #fff;
+    padding: 22px 20px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin: 15px;
+}
+
+/* Image area */
+.card-img-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 182px;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+}
+
+.card-img-wrap img {
+    max-width: 100%;
+    max-height: 178px;
+    object-fit: contain;
+    display: block;
+}
+
+.card-img-fallback {
+    width: 100%;
+    height: 170px;
+    background: #f4f4f4;
+    border-radius: 6px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: #ccc;
+}
+
+/* Title */
+.card-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: #111;
+    line-height: 1.45;
+    margin-bottom: 10px;
+    flex: 1;
+}
+
+/* Stars */
+.card-rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.stars-row {
+    display: flex;
+    gap: 1px;
+}
+
+.sf {
+    color: #f5a623;
+    font-size: 17px;
+}
+
+.se {
+    color: #d0d0d0;
+    font-size: 17px;
+}
+
+.review-ct {
+    font-size: 12.5px;
+    color: #555;
+}
+
+/* Price */
+.card-price {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 9px;
+}
+
+/* Weight badge */
+.card-badge {
+    display: inline-flex;
+    align-items: center;
+    background: #111;
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 4px 11px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    align-self: flex-start;
+}
+
+/* Add to button */
+.card-btn {
+    width: 100%;
+    background: #1a35f0;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 14px 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: auto;
+}
+.card-btn:hover {
+    background: #f5f5f5;
+    border: #1a1a1a solid 1px;
+    color: #1a1a1a;
+}
+
+/* ════════════════════════════════════
+     7.  PAGINATION
+  ════════════════════════════════════ */
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 3px;
+    padding: 20px 56px 52px;
+}
+
+.pag-label {
+    font-size: 14px;
+    color: #333;
+    margin-right: 5px;
+}
+
+.pag-n {
+    width: 33px;
+    height: 33px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.pag-n.on {
+    background: #1a35f0;
+    color: #fff;
+    font-weight: 700;
+}
+
+.pag-dots {
+    font-size: 14px;
+    color: #555;
+    padding: 0 3px;
+}
+
+.pag-arrow {
+    font-size: 19px;
+    color: #1a35f0;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0 2px;
+}
+.promo-info {
+    background-color: rgba(115, 244, 135, 0.997);
+    width: 100%;
+    padding: 10px 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.promo-info h3 {
+    font-weight:800;
+    text-align: center;
+    width: 30%;
+}
+
+
+/* ══════════════════════════════
+     FOOTER
+  ══════════════════════════════ */
+.site-footer {
+    background: #1a56db;
+    padding: 44px 64px 52px;
+    color: #ffffff;
+    width: 100%;
+}
+
+/* ── TOP LOGO ── */
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 36px;
+    gap: 2px;
+}
+
+.footer-logo .paw-icon {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.footer-logo .brand-name {
+    font-size: 17px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 1.3;
+}
+
+/* ── GRID ── */
+.footer-grid {
+    display: flex;
+    gap: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+/* ── SHARED COLUMN STYLES ── */
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-col h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 18px;
+    line-height: 1.3;
+}
+
+.footer-col a,
+.footer-col p,
+.footer-col span {
+    font-size: 14.5px;
+    font-weight: 400;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.footer-col a:last-child,
+.footer-col p:last-child {
+    margin-bottom: 0;
+}
+
+/* ── COL 1: PetPalooza ── */
+.col-brand {
+    min-width: 140px;
+}
+
+/* ── COL 2: Categories ── */
+.col-categories {
+    min-width: 140px;
+}
+
+/* ── COL 3: Support ── */
+.col-support {
+    min-width: 180px;
+}
+
+/* ── COL 4: Follow + Get in Touch ── */
+.col-follow {
+    min-width: 260px;
+}
+
+.follow-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.follow-heading {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-right: 4px;
+    white-space: nowrap;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+    line-height: 1;
+}
+
+.social-icons svg {
+    width: 30px;
+    height: 30px;
+}
+
+.git-section h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.git-section p {
+    font-size: 14.5px;
+    color: #ffffff;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ── COL 5: Subscribe ── */
+.col-subscribe {
+    min-width: 220px;
+}
+
+.col-subscribe h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.subscribe-input {
+    width: 100%;
+    padding: 12px 16px;
+    background: #e8e8e8;
+    border: none;
+    outline: none;
+    font-size: 14.5px;
+    color: #555;
+    margin-bottom: 10px;
+    border-radius: 2px;
+}
+
+.subscribe-input::placeholder {
+    color: #888;
+}
+
+.subscribe-btn {
+    width: 100%;
+    padding: 12px 16px;
+    background: #e8e8e8;
+    border: none;
+    font-size: 14.5px;
+    font-weight: 500;
+    color: #1a1a1a;
+    cursor: pointer;
+    border-radius: 2px;
+    text-align: center;
+}

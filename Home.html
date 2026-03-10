@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetPalooza – Pet Supply Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- ═══════════════════════════════
+     TOP CONTACT BAR
+═══════════════════════════════ -->
+<div class="top-bar">
+  <a href="#">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+         stroke="#444" stroke-width="2.2" stroke-linecap="round">
+      <path d="M22 16.92v3a2 2 0 01-2.18 2
+               19.79 19.79 0 01-8.63-3.07
+               A19.5 19.5 0 013.07 9.81
+               19.79 19.79 0 01.12 1.18 2 2 0 012.1 0h3
+               a2 2 0 012 1.72c.13.96.36 1.9.7 2.81
+               a2 2 0 01-.45 2.11L6.14 7.9
+               a16 16 0 006.97 6.97l1.27-1.27
+               a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7
+               A2 2 0 0122 16.92z"/>
+    </svg>
+    +91-1234567890
+  </a>
+  <a href="#">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+         stroke="#444" stroke-width="2.2" stroke-linecap="round">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <polyline points="22,6 12,13 2,6"/>
+    </svg>
+    Support@petpalooza.com
+  </a>
+</div>
+
+<!-- ═══════════════════════════════
+     MAIN HEADER  (white)
+═══════════════════════════════ -->
+<div class="main-header">
+
+  <!-- LOGO: two paw prints, green→brown gradient -->
+  <a class="logo" href="#">
+    <svg width="66" height="42" viewBox="0 0 130 48" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="pg1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#25c922"/>
+          <stop offset="100%"   stop-color="#de842a"/>   
+        </linearGradient>
+        <linearGradient id="pg2" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%"   stop-color="#25c922"/>
+          <stop offset="100%" stop-color="#de842a"/>
+        </linearGradient>
+      </defs>
+       <!-- Paw 1 -->
+      <g>
+        <ellipse cx="32" cy="34" rx="13" ry="10" fill="url(#pg1)"/>
+        <ellipse cx="20" cy="24" rx="6"  ry="7.5" fill="url(#pg1)"/>
+        <ellipse cx="32" cy="18" rx="6"  ry="7.5" fill="url(#pg1)"/>
+        <ellipse cx="44" cy="24" rx="6"  ry="7.5" fill="url(#pg1)"/>
+        <ellipse cx="25" cy="13" rx="4.5" ry="5.5" fill="url(#pg1)"/>
+      </g>
+      <!-- Paw 2 -->
+      <g transform="translate(60,2)">
+        <ellipse cx="32" cy="34" rx="13" ry="10" fill="url(#pg2)"/>
+        <ellipse cx="20" cy="24" rx="6"  ry="7.5" fill="url(#pg2)"/>
+        <ellipse cx="32" cy="18" rx="6"  ry="7.5" fill="url(#pg2)"/>
+        <ellipse cx="44" cy="24" rx="6"  ry="7.5" fill="url(#pg2)"/>
+        <ellipse cx="25" cy="13" rx="4.5" ry="5.5" fill="url(#pg2)"/>
+      </g>
+    </svg>
+    <span class="logo-text">PetPalooza</span>
+  </a> 
+  <!-- <nav class="navbar">
+    <a class="nav-logo" href="#">
+      <span class="paw">🐾</span>
+      <span class="brand">PetPalooza</span>
+    </a> -->
+
+  <!-- SEARCH BAR -->
+  <div class="search-wrap">
+    <div class="search-bar">
+      <svg width="16" height="16" viewBox="0 0 24 24"
+           fill="none" stroke="#262626" stroke-width="2.5">
+        <circle cx="11" cy="11" r="8"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <input type="text" placeholder="Search for products">
+    </div>
+  </div>
+
+  <!-- RIGHT NAV + ICONS -->
+  <div class="header-right">
+    <a href="Home.html" class="hlink active">Home</a>
+    <a href="About.html" class="hlink">About</a>
+    <a href="Contact.html" class="hlink">Contact</a>
+
+   <a href="login.html" class="hlink icon">
+        <i class="bx bx-user-circle"></i> Login
+      </a>
+    
+      <div class="cart-wrap">
+        <a href="cart.html" class="hlink icon">
+          <i class="bx bx-cart-alt"></i>
+          Cart
+        </a>
+        <span class="badge-1">1</span>
+      </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════
+     NAV BAR  — blue, centered
+═══════════════════════════════ -->
+<nav class="nav-bar">
+  <a href="dogpage.html">Dog
+    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <a href="catpage.html">Cat
+    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <a href="smallpets.html">Small pets
+    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <a href="petservice.html">Pet Service
+    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <a href="#">Shop by Brand
+    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <a href="#">Shop by Breed
+    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <a href="consultvet.html">Consult a Vet</a>
+</nav>
+
+<!-- ═══════════════════════════════
+     HERO CAROUSEL
+═══════════════════════════════ -->
+<div class="hero-outer">
+  <div class="carousel-track">
+
+   
+     <!-- SLIDE 1: Monsoon Edition -->
+    <div class="slide">
+      <div class="slide-img">
+        <img src="/petstoreassets/heroslide1dog.png" alt="Dog in raincoat">
+      </div>
+      <div class="slide-info green">
+        <!-- Cloud group -->
+        <div class="cloud-group">
+          <svg width="52" height="36" viewBox="0 0 90 60" fill="white" stroke="#1a56db" stroke-width="2">
+            <ellipse cx="45" cy="42" rx="32" ry="20"/>
+            <ellipse cx="26" cy="36" rx="20" ry="16"/>
+            <ellipse cx="62" cy="32" rx="25" ry="18"/>
+            
+          </svg>
+          <svg width="52" height="36" viewBox="0 0 90 60" fill="white" stroke="#1a56db" stroke-width="2">
+            <ellipse cx="45" cy="42" rx="32" ry="20"/>
+            <ellipse cx="26" cy="36" rx="20" ry="16"/>
+            <ellipse cx="62" cy="32" rx="25" ry="18"/>
+          </svg>
+        </div>
+        <!-- Raindrops -->
+        <div style="position:absolute;top:76px;left:44px;display:flex;gap:10px;align-items:flex-end;">
+          <span style="color:#5ba3f5;font-size:22px;font-weight:900;line-height:1;">•</span>
+          <span style="color:#5ba3f5;font-size:17px;font-weight:900;line-height:1;margin-bottom:-6px;">•</span>
+          <span style="color:#5ba3f5;font-size:22px;font-weight:900;line-height:1;">•</span>
+        </div>
+        <div style="position:absolute;top:104px;left:35px;">
+          <span style="color:#5ba3f5;font-size:15px;font-weight:900;">•</span>
+        </div>
+
+        <!-- Umbrella SVG -->
+        <div class="umbrella-wrap">
+          <img src="/petstoreassets/umbrella.png" alt="umbrella image">
+        </div>
+
+        <div class="slide-title">Monsoon<br>Edition<br>for Dogs</div>
+
+        <div class="waterproof">
+          <svg width="46" height="46" viewBox="0 0 50 50" fill="none" stroke="#222" stroke-width="2">
+            <circle cx="25" cy="25" r="21" stroke="#222" stroke-width="2.2"/>
+            <!-- finger swipe icon -->
+            <path d="M25 10 Q15 24 25 36 Q35 24 25 10Z" fill="#222" stroke="none"/>
+            <path d="M17 38 Q22 43 28 40" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </svg>
+          <span>100%<br>Water Proof</span>
+        </div>
+
+        <button class="cta-1 shop-btn">Shop Now</button>
+      </div>
+    </div>
+
+    <!-- ══ SLIDE 2 ══ -->
+  <div class="slide">
+    <div class="slide2 slide-left">
+    <img
+        src="/petstoreassets/heroslide2dog.png"
+      alt="Golden retriever puppy sitting">
+  </div>
+
+       <!-- ── RIGHT: angled green panel ── --> 
+    <!-- faint ghost background image -->
+  <div class="hero-right-bg">
+      <img src="/petstoreassets/heroslide2right.png" alt="doggroup">
+    
+    <!-- Blue discount banner -->
+    <div class="discount-banner">
+      <p>Get upto 40% Discount on all products</p>
+    </div>
+
+    <!-- Dark green rounded content box -->
+    <div class="content-box">
+      <div class="content-intro">
+        <p>If you love your butties</p>
+        <p>You know what's good for them</p>
+        <p>Thats why we decided</p>
+      </div>
+      <div class="content-bold">
+        <p>NO ARTIFICIAL FOOD</p>
+        <p>NO TOXIC TOYA</p>
+      </div>
+    </div>
+        <button class="cta-2 shop-btn">Shop Now</button>
+      </div>
+  </div>
+
+    <!-- ══ SLIDE 3 (screenshot 420) ══ -->
+    <div class="slide">
+
+      <!-- LEFT: green panel -->
+      <div class="slide-left slidebg-3">
+
+        <!-- ── Diamond rate card ── -->
+        <div class="diamond-wrap">
+          <div class="diamond-content">
+            <span class="d-label">Only@</span>
+            <span class="d-price">
+              <span class="rupee">₹</span>399
+            </span>
+          </div>
+        </div>
+
+        <!-- ── Product thumbnail images ── -->
+        <div class="product-thumbs">
+          <!-- Thumb 1: red bandana / bow-tie -->
+          <div class="thumb-card">
+            <img src="/petstoreassets/firstblazer.png" alt="dogcoat">
+          </div>
+            
+          <!-- Thumb 2: black polka-dot bandana -->
+          <div class="thumb-card">
+            <img src="/petstoreassets/secondblazer.png" alt="dogcoat">
+            </div>
+        </div>
+              
+        <!-- ── Shop Now button (bottom-left) ── -->
+        <button class="cta-3 shop-btn">Shop Now</button>
+   
+      </div><!-- /.slide-left -->
+
+        <!-- ── Save 100 tooltip (at column boundary) ── -->
+      <div class="save-tooltip">
+          <div class="tooltip-tail"></div>
+          <div class="tooltip-body">
+            <span class="save-word">Save</span>
+            <span class="save-num">100</span>
+          </div>
+        </div>
+
+      <!-- RIGHT: dog image -->
+      <div class="slide-right">
+        <img
+          src="/petstoreassets/heroslide3dog.png"
+          alt="Golden retriever with red and blue bandanas">
+      </div>
+
+    </div><!-- /.slide (3) -->
+
+  </div><!-- /.carousel-track -->
+
+  <!-- ── Slider dots (below hero, centered) ── -->
+  <div class="slider-dots">
+    <div class="dots-pill">
+      <div class="dot dot1"></div>
+      <div class="dot dot2"></div>
+      <div class="dot dot3"></div>
+    </div>
+  </div>
+
+</div><!-- /.hero-outer -->
+
+<!-- ═══════════════════════════════
+     SHOP BY PET
+═══════════════════════════════ -->
+<section class="shop-by-pet-section">
+  <h2 class="section-title">Shop by Pet</h2>
+
+  <div class="carousel-wrapper">
+    <!-- Left Arrow -->
+    <button class="arrow-btn left-btn hidden" id="prevBtn" aria-label="Previous">
+      <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+
+    <div class="cards-container" id="cardsContainer">
+      <div class="cards-track" id="cardsTrack">
+
+        <div class="pet-card">
+          <div class="pet-image-wrapper">
+            <img src="/petstoreassets/pomerariandog.png" alt="Dog">
+          </div>
+          <span class="pet-label">Dog</span>
+        </div>
+
+        <div class="pet-card">
+          <div class="pet-image-wrapper">
+            <img src="/petstoreassets/persiancat.png" alt="Cat">
+          </div>
+          <span class="pet-label">Cat</span>
+        </div>
+
+        <div class="pet-card">
+          <div class="pet-image-wrapper">
+            <img src="/petstoreassets/tiedrat.png" alt="Hamsters">
+          </div>
+          <span class="pet-label">Hamsters</span>
+        </div>
+
+        <div class="pet-card">
+          <div class="pet-image-wrapper">
+            <img src="/petstoreassets/brownhamster.png" alt="Guinea pigs">
+          </div>
+          <span class="pet-label">Guinea pigs</span>
+        </div>
+
+        <div class="pet-card">
+          <div class="pet-image-wrapper">
+            <img src="/petstoreassets/bluefish.png" alt="Fish">
+          </div>
+          <span class="pet-label">Fish</span>
+        </div>
+
+        <div class="pet-card">
+          <div class="pet-image-wrapper">
+            <img src="/petstoreassets/ratcheese.png" alt="Rats">
+          </div>
+          <span class="pet-label">Rats</span>
+        </div>
+
+        <div class="pet-card">
+          <div class="pet-image-wrapper">
+            <img src="/petstoreassets/rabbitbrown.png" alt="Rabbits">
+          </div>
+          <span class="pet-label">Rabbits</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Right Arrow -->
+    <button class="arrow-btn right-btn" id="nextBtn" aria-label="Next">
+      <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════
+   top rating calming products section 
+    ═══════════════════════════════ -->
+
+
+<section class="products">
+  <h2 class="section-title">Top Rated Calming Products</h2>
+
+  <div class="content-row">
+
+    <!-- LEFT static promo card -->
+    <div class="promo-card">
+      <img src="/petstoreassets/promoimg.png" alt="Dog and cat relaxing">
+      <div class="promo-text">
+        <h3>Stress- Free Summer</h3>
+        <p>Keep your pup calm along all season</p>
+      </div>
+    </div>
+
+    <!-- RIGHT carousel -->
+    <div class="carousel-outer">
+
+      <button class="arrow-btn prev hidden" id="prevBtn" aria-label="Previous">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+
+      <div class="carousel-track-wrap">
+        <div class="carousel-slide" id="slideTrack">
+
+          <div class="product-card">
+            <div class="prod-img-wrap">
+              <img src="/petstoreassets/nativepet.png" alt="Native Pet Calm Chews">
+            </div>
+            <div class="prod-title">Native Pet Calm Chews for Dogs - Anxiety &amp; Calming Supplement</div>
+            <div class="stars">
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+            </div>
+            <div class="prod-price">₹ 299</div>
+          </div>
+
+          <div class="product-card">
+            <div class="prod-img-wrap">
+              <img src="/petstoreassets/calmingbitesorange.png" alt="Zesty Paws Calming Bites">
+            </div>
+            <div class="prod-title">Zesty Paws Advanced Calming Bites for Dogs</div>
+            <div class="stars">
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-empty">★</span>
+            </div>
+            <div class="prod-price">₹ 309</div>
+          </div>
+
+          <div class="product-card">
+            <div class="prod-img-wrap">
+              <img src="/petstoreassets/vetiq.png" alt="VetIQ Calming">
+            </div>
+            <div class="prod-title">VetIQ Calming - 60 Count</div>
+            <div class="stars">
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+            </div>
+            <div class="prod-price">₹ 459</div>
+          </div>
+
+          <div class="product-card">
+            <div class="prod-img-wrap">
+              <img src="/petstoreassets/pethonesty.png" alt="Pet Honesty Hemp Calming">
+            </div>
+            <div class="prod-title">Pet Honesty Hemp Calming Max Strength Soft Chews</div>
+            <div class="stars">
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-empty">★</span>
+            </div>
+            <div class="prod-price">₹ 599</div>
+          </div>
+
+          <div class="product-card">
+            <div class="prod-img-wrap">
+              <img src="https://m.media-amazon.com/images/I/71KlhQm2MeL._AC_SL1500_.jpg" alt="Zesty Paws Hemp Calming Bites">
+            </div>
+            <div class="prod-title">Zesty Paws Hemp Elements Calming Bites for Dogs</div>
+            <div class="stars">
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-empty">★</span>
+            </div>
+            <div class="prod-price">₹ 499</div>
+          </div>
+
+          <div class="product-card">
+            <div class="prod-img-wrap">
+              <img src="https://m.media-amazon.com/images/I/71t6K6MZMOL._AC_SL1500_.jpg" alt="VetriScience Composure">
+            </div>
+            <div class="prod-title">VetriScience Composure Calming Chews 45ct</div>
+            <div class="stars">
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-filled">★</span>
+              <span class="star-empty">★</span>
+            </div>
+            <div class="prod-price">₹ 589</div>
+          </div>
+
+        </div>
+      </div>
+
+      <button class="arrow-btn next" id="nextBtn" aria-label="Next">
+        <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════
+   autoship promo section
+    ═══════════════════════════════ -->
+    <div class="autoship-banner">
+    <div class="autoship-left">
+      <h2>Store - Door savings with Autoship.</h2>
+      <p>SAVE 35%&nbsp; on first order plus stack limited-time deals<br>on top Auroship-items,see terms</p>
+      <button class="btn-shop-save">Shop &amp; Save</button>
+    </div>
+    <div class="autoship-right">
+      <img src="/petstoreassets/catdogplay.png" alt="Cat and dog playing outdoors">
+    </div>
+    <div class="save-badge">
+      <span>Save</span>
+      <span>35%</span>
+    </div>
+  </div>
+
+  <div class="promo-strip">
+    <div class="promo-text">
+      Buy 1 blue wilderness dry dog foog,13-28lbs,<br>get 2 free wild cut Toppers*
+    </div>
+    <img class="promo-img" src="/petstoreassets/bluefoodproduct.png" alt="Blue Wilderness Dog Food">
+    <button class="shop-btn">Shop Now</button>
+  </div>
+
+  <!-- ═══════════════════════════════
+   pet grooming services section
+    ═══════════════════════════════ -->
+
+  <section class="pet-services-section">
+
+    <div class="services-header">
+      <h2>Pet Servicess</h2>
+      <p>Treats Rewards members earn points on every service</p>
+    </div>
+
+    <div class="cards-grid">
+
+      <!-- Grooming -->
+      <div class="service-item">
+        <div class="service-card">
+          <img class="card-img"
+            src="/petstoreassets/petgroom.png"
+            alt="Grooming">
+          <div class="card-label"><span>Grooming</span></div>
+        </div>
+        <p class="service-desc">Summer Salon Special<br>Bandana, toy &amp; more plus 2X points</p>
+      </div>
+
+      <!-- Training -->
+      <div class="service-item">
+        <div class="service-card">
+          <img class="card-img"
+            src="/petstoreassets/dogcathome.png"
+            alt="Training">
+          <div class="card-label"><span>Training</span></div>
+        </div>
+        <p class="service-desc">Any 6-wk. Training Class<br>ONLY $129 (that's $21.50 a week)</p>
+      </div>
+
+      <!-- Petshotel -->
+      <div class="service-item">
+        <div class="service-card">
+          <img class="card-img"
+            src="/petstoreassets/dogbed.png"
+            alt="Petshotel">
+          <div class="card-label"><span>Petshotel</span></div>
+        </div>
+        <p class="service-desc">Stay 4 nights<br>get the 5th night FREE</p>
+      </div>
+
+      <!-- Diggy day camb -->
+      <div class="service-item">
+        <div class="service-card">
+          <img class="card-img"
+            src="/petstoreassets/dogsitstraight.png"
+            alt="Diggy day camb">
+          <div class="card-label"><span>Diggy day camb</span></div>
+        </div>
+        <p class="service-desc">New Camper Special<br>SAVE 50% on 1st day of play</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+   Footer section
+    ═══════════════════════════════ -->
+
+  <footer class="site-footer">
+
+  <!-- TOP LOGO -->
+  <div class="footer-logo">
+    <span class="paw-icon">🐾</span>
+    <span class="brand-name">PetPalooza</span>
+  </div>
+
+  <!-- GRID -->
+  <div class="footer-grid">
+
+    <!-- COL 1: PetPalooza links -->
+    <div class="footer-col col-brand">
+      <h4>PetPalooza</h4>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Shop</a>
+      <a href="#">Blog</a>
+      <a href="#">FAQ</a>
+    </div>
+
+    <!-- COL 2: Categories -->
+    <div class="footer-col col-categories">
+      <h4>Categories</h4>
+      <a href="#">Dog</a>
+      <a href="#">Cat</a>
+      <a href="#">Fish</a>
+      <a href="#">Rats</a>
+      <a href="#">Rabbits</a>
+      <a href="#">Hamsters</a>
+      <a href="#">Guinea pigs</a>
+    </div>
+
+    <!-- COL 3: Support -->
+    <div class="footer-col col-support">
+      <h4>Support</h4>
+      <a href="#">Privacy policy</a>
+      <a href="#">Refund &amp; returns policy</a>
+      <a href="#">Shipping policy</a>
+      <a href="#">Terms &amp; conditions</a>
+    </div>
+
+    <!-- COL 4: Follow + Get in Touch -->
+    <div class="footer-col col-follow">
+
+      <div class="follow-row">
+        <span class="follow-heading">Follow</span>
+        <div class="social-icons">
+          <!-- Facebook -->
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="6" fill="#1877F2"/>
+              <path d="M21 10h-3a1 1 0 00-1 1v3h4l-.5 4H17v9h-4v-9h-3v-4h3v-3a5 5 0 015-5h3v4z" fill="white"/>
+            </svg>
+          </a>
+          <!-- Instagram -->
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="6" fill="url(#ig_grad)"/>
+              <rect x="8" y="8" width="16" height="16" rx="5" stroke="white" stroke-width="1.8" fill="none"/>
+              <circle cx="16" cy="16" r="4" stroke="white" stroke-width="1.8" fill="none"/>
+              <circle cx="21.5" cy="10.5" r="1" fill="white"/>
+              <defs>
+                <linearGradient id="ig_grad" x1="0" y1="32" x2="32" y2="0">
+                  <stop offset="0%" stop-color="#f09433"/>
+                  <stop offset="25%" stop-color="#e6683c"/>
+                  <stop offset="50%" stop-color="#dc2743"/>
+                  <stop offset="75%" stop-color="#cc2366"/>
+                  <stop offset="100%" stop-color="#bc1888"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" aria-label="YouTube">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="6" fill="#FF0000"/>
+              <path d="M25.5 11.5s-.25-1.75-1-2.5c-.95-1-2.02-1-2.5-1.05C19.5 7.8 16 7.8 16 7.8s-3.5 0-6 .15c-.5.05-1.55.05-2.5 1.05-.75.75-1 2.5-1 2.5S6.25 13.5 6.25 15.5v1.85c0 2 .25 4 .25 4s.25 1.75 1 2.5c.95 1 2.2.97 2.75 1.07 2 .19 8.5.19 8.5.19s3.5 0 6-.2c.5-.05 1.55-.05 2.5-1.05.75-.75 1-2.5 1-2.5s.25-2 .25-4V15.5c0-2-.25-4-.25-4zm-11.25 8.15V12.4l6.75 3.63-6.75 3.62z" fill="white"/>
+            </svg>
+          </a>
+          <!-- WhatsApp -->
+          <a href="#" aria-label="WhatsApp">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="6" fill="#25D366"/>
+              <path d="M16 6C10.48 6 6 10.48 6 16c0 1.85.5 3.58 1.37 5.07L6 26l5.07-1.34A9.94 9.94 0 0016 26c5.52 0 10-4.48 10-10S21.52 6 16 6zm5.2 13.8c-.22.6-1.28 1.14-1.76 1.18-.47.04-.48.36-3.04-.7-2.9-1.18-4.7-4.16-4.84-4.35-.14-.2-1.14-1.56-1.14-2.97 0-1.4.72-2.1 1-2.38.26-.28.56-.35.75-.35h.54c.17 0 .4-.06.62.5.22.58.76 1.97.83 2.11.07.14.12.3.02.48-.1.18-.15.3-.3.46-.14.16-.3.35-.42.47-.14.13-.29.28-.13.55.17.27.73 1.2 1.57 1.94 1.08.96 2 1.27 2.27 1.4.28.14.44.12.6-.07.17-.2.72-.84.91-1.12.2-.28.38-.23.64-.14.26.09 1.65.8 1.93.94.28.14.47.21.54.33.07.12.07.68-.15 1.27z" fill="white"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="git-section">
+        <h4>Get in Touch</h4>
+        <p>Call: +91-1234567890<br>Email:support@petpalooza.com</p>
+      </div>
+
+    </div>
+
+    <!-- COL 5: Subscribe -->
+    <div class="footer-col col-subscribe">
+      <h4>For Subscribe,</h4>
+      <input class="subscribe-input" type="email" placeholder="Email">
+      <button class="subscribe-btn">Subscribe Now</button>
+    </div>
+
+  </div>
+</footer>
+
+  
+  
+</body>
+</html>
